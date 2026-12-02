@@ -4,7 +4,7 @@ An interactive Excel dashboard built on the IBM HR Analytics dataset (1,470 empl
 
 > \\\\\\\*\\\\\\\*Which employee groups are leaving, what is it costing the company, and which of these drivers can HR actually act on?\\\\\\\*\\\\\\\*
 
-\[!\[Dashboard preview](images/dashboard-overview.png)](images/dashboard-overview.png)
+[![Dashboard preview](images/dashboard-overview.png)](images/dashboard-overview.png)
 
 
 
