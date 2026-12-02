@@ -2,11 +2,11 @@
 
 An interactive Excel dashboard built on the IBM HR Analytics dataset (1,470 employees). It answers one question:
 
-> \\\*\\\*Which employee groups are leaving, what is it costing the company, and which of these drivers can HR actually act on?\\\*\\\*
+> \\\\\\\*\\\\\\\*Which employee groups are leaving, what is it costing the company, and which of these drivers can HR actually act on?\\\\\\\*\\\\\\\*
 
-!\[Dashboard preview](images/dashboard-overview.png)
+\[!\[Dashboard preview](images/dashboard-overview.png)](images/dashboard-overview.png)
 
-\---
+
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ An interactive Excel dashboard built on the IBM HR Analytics dataset (1,470 empl
 2. **A risk watchlist.** The High and Critical risk bands are **28% of employees but 68% of all leavers**.
 3. **The first year.** One in three employees with 0-1 years of tenure leaves.
 
-\---
+
 
 ## Custom Risk Score
 
@@ -66,7 +66,7 @@ An additive score built in Excel to test whether the drivers combine into someth
 
 Critical-band employees leave at roughly **13x** the rate of Low-band employees.
 
-\---
+
 
 ## Dashboard Contents
 
@@ -81,9 +81,7 @@ Critical-band employees leave at roughly **13x** the rate of Low-band employees.
 |Sheet|Purpose|
 |-|-|
 |`Dashboard`|Final one-page view with charts, slicers and key findings|
-|`Drivers`|All pivot tables and chart sources|
-|`Main\\\_Data`|Cleaned data as an Excel Table (`tblHR`) with calculated columns|
-|`Summary`|Headline KPIs and the job-satisfaction label lookup|
+|`Main\_Data`|Cleaned data as an Excel Table (`tblHR`) with calculated columns|
 
 ## Method
 
@@ -121,7 +119,7 @@ Open `HR-Employee-Attrition.xlsx` in desktop Excel 2021 or Microsoft 365 (XLOOKU
 
 [IBM HR Analytics Employee Attrition \& Performance](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset), Kaggle.
 
-\---
+
 
 **Sahira Salam** · M.Sc. Computer Engineering, DTU · Copenhagen, Denmark
 [LinkedIn](https://linkedin.com/in/sahira-salam)
